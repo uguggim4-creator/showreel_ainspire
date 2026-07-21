@@ -17,6 +17,32 @@ const yt = (id: string) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
 export const works: Work[] = [
   // ── 히어로 영상 (맨 앞) ──
   {
+    id: "robot-film",
+    title: "로봇 SF — 제로",
+    client: "AInspire Original Series",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "09:09",
+    description:
+      "AI에게 '수백억짜리 로봇 영화를 만들어줘'라고 하면 벌어지는 일. 격납고의 거대 메카, 콕핏, 도시 전투까지 — 블록버스터급 로봇 SF를 AI만으로 구현한 4K 오리지널 숏필름.",
+    youtubeId: "fojJZDRei-U",
+    thumbnail: yt("fojJZDRei-U"),
+    thumbnailColor: "from-slate-900 via-cyan-800 to-blue-900",
+  },
+  {
+    id: "occult-thriller",
+    title: "오컬트 스릴러 — 예언판매자",
+    client: "AInspire Original Series",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "08:40",
+    description:
+      "스타 무당 백도현은 20년간 신내림을 대행 판매해 사업을 키웠지만, 그는 신을 받은 적이 없다. 무속과 욕망이 교차하는 4K AI 오컬트 스릴러.",
+    youtubeId: "ocFtASnkZCE",
+    thumbnail: yt("ocFtASnkZCE"),
+    thumbnailColor: "from-red-900 via-rose-800 to-slate-900",
+  },
+  {
     id: "yellow-ep01",
     title: "Yellow Ep01",
     client: "AInspire Original Series",
@@ -356,52 +382,52 @@ interface HeroSlide {
 export const heroSlides: HeroSlide[] = [
   {
     id: 1,
+    headline: "Robot Film",
+    subline: "AInspire 오리지널 — 수백억짜리 로봇 영화를 AI로",
+    description: "AI에게 '로봇 영화 만들어줘'라고 하면 벌어지는 일",
+    videoSrc: "/videos/hero-robot-film.mp4",
+  },
+  {
+    id: 2,
+    headline: "Occult Thriller",
+    subline: "AInspire 오리지널 — 스타 무당 백도현",
+    description: "20년간 신내림을 팔았지만, 그는 신을 받은 적이 없다",
+    videoSrc: "/videos/hero-occult-thriller.mp4",
+  },
+  {
+    id: 3,
     headline: "Yellow",
     subline: "AInspire Original Series — Ep01",
     description: "평범한 직장인이 동료를 잡아먹었습니다",
     videoSrc: "/videos/hero-yellow-web.mp4",
   },
   {
-    id: 2,
+    id: 4,
     headline: "Green Sanctuary",
     subline: "IKEA AI Spec Ad — 숲을 품은 내추럴 거실",
     description: "AI가 그린 공간, 자연을 닮은 인테리어",
     videoSrc: "/videos/hero-green-sanctuary.mp4",
   },
   {
-    id: 3,
+    id: 5,
     headline: "Vivid Kitsch",
     subline: "이케아 AI 가상 광고 — 도파민이 터지는 키치한 놀이터",
     description: "색감으로 말하는 AI 크리에이티브",
     videoSrc: "/videos/hero-vivid-kitsch.mp4",
   },
   {
-    id: 4,
+    id: 6,
     headline: "Dior",
     subline: "AI Spec Commercial — Luxury Reimagined",
     description: "AI로 재해석한 럭셔리 브랜드의 세계관",
     videoSrc: "/videos/hero-dior.mp4",
   },
   {
-    id: 5,
+    id: 7,
     headline: "6 AI Directors",
     subline: "AI 조연출 6명을 동시에 부리는 제작 워크플로우",
     description: "여러 AI 에이전트를 병렬로 — 영상 제작의 새로운 방식",
     videoSrc: "/videos/hero-ai-directors.mp4",
-  },
-  {
-    id: 6,
-    headline: "Lip Sync",
-    subline: "핀테크 AI 광고 — 연기까지 가능해진 4K 립싱크",
-    description: "완벽한 입모양, AI가 연기하는 시대",
-    videoSrc: "/videos/hero-fintech-lipsync.mp4",
-  },
-  {
-    id: 7,
-    headline: "Selective",
-    subline: "Selective Brand Film — 8K 프리미엄 브랜드 필름",
-    description: "AI로 빚어낸 브랜드의 정체성과 감성",
-    videoSrc: "/videos/hero-selective.mp4",
   },
   {
     id: 8,
