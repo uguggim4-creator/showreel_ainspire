@@ -17,6 +17,19 @@ const yt = (id: string) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
 export const works: Work[] = [
   // ── 히어로 영상 (맨 앞) ──
   {
+    id: "clockwork-library",
+    title: "판타지 — 태엽 도서관",
+    client: "AInspire Original Series",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "02:45",
+    description:
+      "매일 책을 닦지만 단 한 번도 펼치지 않는 노인. 그가 평생 지켜온 태엽 도서관의 비밀을 그린 4K AI 단편영화.",
+    youtubeId: "LJbj1wu1R3s",
+    thumbnail: yt("LJbj1wu1R3s"),
+    thumbnailColor: "from-stone-900 via-amber-800 to-yellow-900",
+  },
+  {
     id: "robot-film",
     title: "로봇 SF — 제로",
     client: "AInspire Original Series",
