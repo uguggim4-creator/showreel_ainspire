@@ -10,25 +10,13 @@ export interface Work {
   thumbnailColor: string;
   videoUrl?: string;
   youtubeId?: string;
+  pinned?: boolean;
 }
 
 const yt = (id: string) => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
 
-export const works: Work[] = [
+const workList: Work[] = [
   // ── 히어로 영상 (맨 앞) ──
-  {
-    id: "dahoe-silk-braiding",
-    title: "다회 — The Art of Korean Silk Braiding",
-    client: "AInspire Original",
-    category: "Concept Film",
-    year: 2026,
-    duration: "02:05",
-    description:
-      "1425년 조선의 기록에도 등장하는 한국 전통 끈 공예 '다회'. 명주실 한 올을 고르는 손끝에서 하나의 끈이 완성되기까지를 영화처럼 담아낸 4K AI 시네마틱 필름입니다. 인물과 공간의 기준을 먼저 세우고 장면마다 손의 동작과 카메라 무빙을 다시 설계한 제작 과정까지 함께 공개합니다.",
-    youtubeId: "VOtkCf-DQMs",
-    thumbnail: yt("VOtkCf-DQMs"),
-    thumbnailColor: "from-teal-900 via-cyan-800 to-slate-900",
-  },
   {
     id: "marcels-heart",
     title: "마르셀의 심장",
@@ -41,6 +29,98 @@ export const works: Work[] = [
     youtubeId: "R4VIwBSSQrQ",
     thumbnail: yt("R4VIwBSSQrQ"),
     thumbnailColor: "from-amber-900 via-orange-800 to-stone-900",
+    pinned: true,
+  },
+  {
+    id: "ghost-last-train",
+    title: "귀신 전용 막차",
+    client: "AInspire Original",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "03:00",
+    description:
+      "할로윈 밤, 귀신 전용 막차에 마녀 한 명이 올라탑니다. 귀신 친구 도토, 호박등, 은행나무 길까지 — Newtake로 만든 3분 4K AI 웹드라마.",
+    youtubeId: "5Go5LlCY6kg",
+    thumbnail: yt("5Go5LlCY6kg"),
+    thumbnailColor: "from-orange-900 via-purple-900 to-slate-900",
+  },
+  {
+    id: "romeo-juliet-ai-musical",
+    title: "로미오와 줄리엣 — AI 뮤지컬",
+    client: "AInspire Original",
+    category: "Music Video",
+    year: 2026,
+    duration: "01:32",
+    description:
+      "로미오와 줄리엣을 오리지널 곡 뮤지컬로 만들었습니다. 발코니의 첫 만남부터 지하 묘실의 마지막까지 1분 32초에 담은 4K AI 뮤지컬 — GPT Astra가 Artlist MCP로 연출하고 이미지와 영상은 Artlist 영상 모델로 제작, 곡은 직접 작곡한 오리지널입니다.",
+    youtubeId: "69CSMX7f8hw",
+    thumbnail: yt("69CSMX7f8hw"),
+    thumbnailColor: "from-rose-900 via-red-800 to-indigo-900",
+  },
+  {
+    id: "climate-who-heated-it",
+    title: "누가 데운 걸까 — 기후 위기 필름",
+    client: "AInspire Original",
+    category: "Concept Film",
+    year: 2026,
+    duration: "01:40",
+    description:
+      "누가 데운 걸까. 재난을 거꾸로 되감으면 끝에 무엇이 있을까요? 클립 세 개를 거꾸로 이어 재난 현장에서 거실까지 거슬러 올라가는 4K 기후 위기 필름. Newtake로 제작했습니다.",
+    youtubeId: "iYHnoeunk10",
+    thumbnail: yt("iYHnoeunk10"),
+    thumbnailColor: "from-orange-900 via-red-800 to-sky-900",
+  },
+  {
+    id: "lumina-cathedral-one-take",
+    title: "세 거장이 한 성당을 짓다 — AI 원테이크",
+    client: "AInspire Original",
+    category: "Concept Film",
+    year: 2026,
+    duration: "00:44",
+    description:
+      "깎는다. 견딘다. 하나의 캔버스. 미켈란젤로, 샤갈, 다빈치를 닮은 세 거장이 서로 다른 시대에서 한 성당을 함께 짓습니다. Lumina Canvas로 만든, 컷 없이 이어지는 43초 AI 원테이크 영상.",
+    youtubeId: "72YAZOK6QMA",
+    thumbnail: yt("72YAZOK6QMA"),
+    thumbnailColor: "from-stone-900 via-amber-800 to-blue-900",
+  },
+  {
+    id: "mother-of-pearl-bird",
+    title: "자개 새의 마지막 날개",
+    client: "AInspire Original",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "01:19",
+    description:
+      "제주의 바다는 조개껍데기에 빛의 결을 남깁니다. 날개 한 조각이 비어 있는 자개 새, 두 장인이 그 자리를 채웁니다. 이미지와 영상을 Artlist로 만든 1분 18초 AI 단편.",
+    youtubeId: "u6691UL1aUk",
+    thumbnail: yt("u6691UL1aUk"),
+    thumbnailColor: "from-teal-900 via-emerald-800 to-indigo-900",
+  },
+  {
+    id: "dragon-eye-last-stitch",
+    title: "용의 눈, 마지막 한 땀",
+    client: "AInspire Original",
+    category: "AI Short Film",
+    year: 2026,
+    duration: "01:21",
+    description:
+      "금실이 부족해진 순간, 자수장은 무엇을 선택할까요. 눈 하나만 남겨 둔 곤룡포의 용 — 마지막 한 땀이 그 눈을 뜨게 합니다. 이미지와 영상을 Artlist로 만든 1분 20초 궁중 자수 AI 단편.",
+    youtubeId: "vcyuBjXve2A",
+    thumbnail: yt("vcyuBjXve2A"),
+    thumbnailColor: "from-red-900 via-amber-700 to-stone-900",
+  },
+  {
+    id: "dahoe-silk-braiding",
+    title: "다회 — The Art of Korean Silk Braiding",
+    client: "AInspire Original",
+    category: "Concept Film",
+    year: 2026,
+    duration: "02:05",
+    description:
+      "1425년 조선의 기록에도 등장하는 한국 전통 끈 공예 '다회'. 명주실 한 올을 고르는 손끝에서 하나의 끈이 완성되기까지를 영화처럼 담아낸 4K AI 시네마틱 필름입니다. 인물과 공간의 기준을 먼저 세우고 장면마다 손의 동작과 카메라 무빙을 다시 설계한 제작 과정까지 함께 공개합니다.",
+    youtubeId: "VOtkCf-DQMs",
+    thumbnail: yt("VOtkCf-DQMs"),
+    thumbnailColor: "from-teal-900 via-cyan-800 to-slate-900",
   },
   {
     id: "clockwork-library",
@@ -407,6 +487,12 @@ export const works: Work[] = [
     thumbnail: yt("zBcp3xItXC8"),
     thumbnailColor: "from-orange-900 via-yellow-800 to-amber-900",
   },
+];
+
+// pinned 작품은 배열 내 위치와 상관없이 항상 맨 앞에 고정
+export const works: Work[] = [
+  ...workList.filter((w) => w.pinned),
+  ...workList.filter((w) => !w.pinned),
 ];
 
 interface HeroSlide {
