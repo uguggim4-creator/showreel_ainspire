@@ -493,7 +493,7 @@ export function Footer() {
               >
                 gun@ainspire.co.kr
               </a>
-              <p className="text-sm text-white/55">서울시 마포구 성지길 25-11 3층 A115호</p>
+              <p className="text-sm text-white/55">서울특별시 서대문구 통일로 333, 나동 3층</p>
               <p className="text-sm text-white/55">02-6048-3032</p>
             </div>
           </div>
